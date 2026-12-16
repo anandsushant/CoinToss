@@ -1,0 +1,33 @@
+consensus_rank,feature,family,shap_mean_abs,l1_coef,rfe_rank,avg_method_rank,direction,status,business_explanation
+1,close_sma10_ratio,Trend,0.06703,-0.0198,1,5.5,higher value pushes toward UP,SELECTED,How far price sits above or below its n-day average. Positive means price is above trend.
+2,ret_lag20,Return/risk,0.03878,0.0654,1,5.83,higher value pushes toward UP,SELECTED,"Past return over 1, 5 or 20 days. Captures short-term momentum or reversal."
+3,bb_upper_dist,Volatility,0.05882,0.066,2,6.5,higher value pushes toward UP,SELECTED,Distance from price to the upper band. Small means price is stretched upward.
+4,gap_ret,Return/risk,0.07735,0.0473,3,7.17,higher value pushes toward UP,SELECTED,Overnight gap from yesterday's close to today's open. Reflects news since the close.
+5,close_sma50_ratio,Trend,0.01982,-0.0793,1,9.17,higher value pushes toward DOWN,dropped: correlated with ret_lag20 (0.87),How far price sits above or below its n-day average. Positive means price is above trend.
+6,ret_lag5,Return/risk,0.03211,0.0008,1,9.83,higher value pushes toward UP,dropped: correlated with close_sma10_ratio (0.93),"Past return over 1, 5 or 20 days. Captures short-term momentum or reversal."
+7,vol_ratio_20,Volume,0.08278,0.0174,6,10.83,higher value pushes toward UP,SELECTED,Today's volume versus its 20-day average. High values often come with news.
+8,stoch_k_14,Momentum,0.01179,0.0462,1,12.17,higher value pushes toward UP,SELECTED,Where the close sits in its recent high-low range. Near 100 means closing at the highs.
+9,close_sma200_ratio,Trend,0.02999,0.0,1,14.17,no clear direction,SELECTED,How far price sits above or below its n-day average. Positive means price is above trend.
+10,atr_14_pct,Volatility,0.02051,-0.0174,3,14.5,higher value pushes toward DOWN,SELECTED,Typical daily price range as a share of price. A measure of how much the stock moves.
+11,ret_std_20,Volatility,0.0328,-0.0196,8,14.5,higher value pushes toward DOWN,SELECTED,Standard deviation of recent daily returns. Volatility tends to cluster.
+12,williams_r_14,Momentum,0.0036,0.0293,1,14.83,higher value pushes toward UP,dropped: correlated with stoch_k_14 (1.00),"Inverse of the stochastic reading. Near 0 is overbought, near -100 oversold."
+13,vol_chg_1,Volume,0.05604,0.0008,9,15.17,no clear direction,SELECTED,One-day change in trading activity.
+14,obv_chg_10_norm,Volume,0.04144,0.0,5,16.5,no clear direction,not selected (outside top 10),Net volume flow over 10 days. Positive means volume has favoured up days.
+15,stoch_d_3,Momentum,0.01908,0.0,1,16.83,higher value pushes toward DOWN,dropped: correlated with stoch_k_14 (0.92),Where the close sits in its recent high-low range. Near 100 means closing at the highs.
+16,close_ema12_ratio,Trend,0.01841,0.0,1,17.5,higher value pushes toward DOWN,dropped: correlated with close_sma10_ratio (0.97),"Like the SMA ratio but weights recent days more, so it reacts faster."
+17,macd_signal_pct,Trend,0.02605,0.0,4,18.83,higher value pushes toward DOWN,not selected (outside top 10),Smoothed MACD. A slower read on the medium-term trend.
+18,macd_hist_pct,Trend,0.01881,-0.0032,7,18.83,higher value pushes toward UP,not selected (outside top 10),Gap between MACD and its signal line. Shows whether trend momentum is speeding up or fading.
+19,open_close_ret,Return/risk,0.02964,0.0,5,18.83,higher value pushes toward DOWN,not selected (outside top 10),Intraday move from open to close. Shows who won the session.
+20,roc_10,Momentum,0.00959,0.0,1,19.17,no clear direction,dropped: correlated with macd_hist_pct (0.87),Percentage price change over the last 10 days. Raw recent momentum.
+21,rsi_14,Momentum,0.02359,0.0,4,19.5,higher value pushes toward DOWN,dropped: correlated with ret_lag20 (0.87),"Balance of recent gains and losses. Very high looks overbought, very low looks oversold."
+22,bb_pctb_20,Volatility,0.00907,0.0,1,19.5,higher value pushes toward UP,dropped: correlated with stoch_k_14 (0.93),Position of price inside its Bollinger Bands. Above 1 means above the upper band.
+23,ret_lag1,Return/risk,0.0345,0.0,9,19.83,higher value pushes toward UP,dropped: correlated with open_close_ret (0.87),"Past return over 1, 5 or 20 days. Captures short-term momentum or reversal."
+24,close_sma20_ratio,Trend,0.00743,0.0,1,20.17,higher value pushes toward DOWN,dropped: correlated with stoch_k_14 (0.88),How far price sits above or below its n-day average. Positive means price is above trend.
+25,adx_14,Trend,0.04324,0.0,11,20.17,higher value pushes toward DOWN,not selected (outside top 10),Strength of the trend regardless of direction. High means a strong trend is in place.
+26,bb_width_20,Volatility,0.02905,0.0,7,20.5,higher value pushes toward UP,not selected (outside top 10),Width of the bands relative to price. Wide means the market has been volatile.
+27,close_sma100_ratio,Trend,0.01121,0.0,2,20.83,higher value pushes toward DOWN,dropped: correlated with close_sma200_ratio (0.89),How far price sits above or below its n-day average. Positive means price is above trend.
+28,mdd_20,Return/risk,0.03158,0.0,10,21.5,higher value pushes toward UP,not selected (outside top 10),Worst peak-to-trough fall in the last 20 days.
+29,mfi_14,Volume,0.0259,0.0,10,23.17,no clear direction,not selected (outside top 10),Volume-weighted overbought/oversold reading. Like RSI but includes volume.
+30,bb_lower_dist,Volatility,0.01056,0.0,6,23.83,higher value pushes toward UP,not selected (outside top 10),Distance from price to the lower band. Small means price is stretched downward.
+31,macd_pct,Trend,0.01322,0.0,8,24.17,no clear direction,dropped: correlated with macd_signal_pct (0.94),Difference between fast and slow averages. Positive means short-term trend is above long-term.
+32,close_ema26_ratio,Trend,0.00831,0.0,11,28.17,higher value pushes toward DOWN,dropped: correlated with ret_lag20 (0.88),"Like the SMA ratio but weights recent days more, so it reacts faster."

@@ -1,0 +1,129 @@
+{
+  "conservative": {
+    "model_date": "2026-12-03",
+    "model": "decision_tree",
+    "horizon_months": 12,
+    "max_drawdown": 0.15,
+    "score_weights": {
+      "prob_up": 0.05,
+      "momentum": 0.1,
+      "low_vol": 0.4,
+      "low_dd": 0.3,
+      "liquidity": 0.15
+    },
+    "tilt": 0.25,
+    "max_vol": 0.24,
+    "weights": {
+      "LT.NS": 0.24095267235054016,
+      "HDFCBANK.NS": 0.11315768023938917,
+      "ITC.NS": 0.10780943167086085,
+      "RELIANCE.NS": 0.10724645813733152,
+      "TCS.NS": 0.0917646859652758
+    },
+    "cash_weight": 0.3390690716366025,
+    "excluded": {},
+    "flagged": {
+      "LT.NS": "trailing 1-year drawdown -24.3% is worse than the 15% tolerance",
+      "HDFCBANK.NS": "forecast volatility 26.4% above the 24% limit for the conservative profile; trailing 1-year drawdown -31.5% is worse than the 15% tolerance",
+      "ITC.NS": "forecast volatility 24.2% above the 24% limit for the conservative profile; trailing 1-year drawdown -34.3% is worse than the 15% tolerance",
+      "RELIANCE.NS": "forecast volatility 27.3% above the 24% limit for the conservative profile; trailing 1-year drawdown -26.9% is worse than the 15% tolerance",
+      "TCS.NS": "forecast volatility 31.3% above the 24% limit for the conservative profile; trailing 1-year drawdown -38.5% is worse than the 15% tolerance"
+    },
+    "risk_summary": {
+      "invested_fraction": 0.6609309283633975,
+      "cash_fraction": 0.3390690716366025,
+      "forecast_annual_vol_fully_invested": 0.1665192374710561,
+      "forecast_annual_vol_after_cash": 0.11005771421211015,
+      "trailing_1y_max_drawdown_fully_invested": -0.22695261117743604,
+      "trailing_1y_max_drawdown_after_cash": -0.15405562091401814,
+      "drawdown_tolerance": 0.15,
+      "within_tolerance": true,
+      "horizon_months": 12,
+      "one_sigma_range_over_horizon": 0.11005771421211015
+    },
+    "disclaimer": "RESEARCH PROTOTYPE, NOT PERSONALISED FINANCIAL ADVICE. Forecasts are uncertain. The models in this project are purely for research and learning purpose. Users must independently assess suitability."
+  },
+  "balanced": {
+    "model_date": "2026-12-03",
+    "model": "decision_tree",
+    "horizon_months": 12,
+    "max_drawdown": 0.25,
+    "score_weights": {
+      "prob_up": 0.15,
+      "momentum": 0.2,
+      "low_vol": 0.3,
+      "low_dd": 0.2,
+      "liquidity": 0.15
+    },
+    "tilt": 0.5,
+    "max_vol": 0.3,
+    "weights": {
+      "HDFCBANK.NS": 0.19472247497725206,
+      "LT.NS": 0.38580527752502275,
+      "ITC.NS": 0.18289353958143767,
+      "RELIANCE.NS": 0.17015468607825296,
+      "TCS.NS": 0.06642402183803459
+    },
+    "cash_weight": 0.0,
+    "excluded": {},
+    "flagged": {
+      "HDFCBANK.NS": "trailing 1-year drawdown -31.5% is worse than the 25% tolerance",
+      "ITC.NS": "trailing 1-year drawdown -34.3% is worse than the 25% tolerance",
+      "RELIANCE.NS": "trailing 1-year drawdown -26.9% is worse than the 25% tolerance",
+      "TCS.NS": "forecast volatility 31.3% above the 30% limit for the balanced profile; trailing 1-year drawdown -38.5% is worse than the 25% tolerance"
+    },
+    "risk_summary": {
+      "invested_fraction": 1.0,
+      "cash_fraction": 0.0,
+      "forecast_annual_vol_fully_invested": 0.16952343535228698,
+      "forecast_annual_vol_after_cash": 0.16952343535228698,
+      "trailing_1y_max_drawdown_fully_invested": -0.22019937860768868,
+      "trailing_1y_max_drawdown_after_cash": -0.22019937860768868,
+      "drawdown_tolerance": 0.25,
+      "within_tolerance": true,
+      "horizon_months": 12,
+      "one_sigma_range_over_horizon": 0.16952343535228698
+    },
+    "disclaimer": "RESEARCH PROTOTYPE, NOT PERSONALISED FINANCIAL ADVICE. Forecasts are uncertain. The models in this project are purely for research and learning purpose. Users must independently assess suitability."
+  },
+  "growth": {
+    "model_date": "2026-12-03",
+    "model": "decision_tree",
+    "horizon_months": 12,
+    "max_drawdown": 0.35,
+    "score_weights": {
+      "prob_up": 0.25,
+      "momentum": 0.35,
+      "low_vol": 0.1,
+      "low_dd": 0.1,
+      "liquidity": 0.2
+    },
+    "tilt": 0.75,
+    "max_vol": 0.4,
+    "weights": {
+      "HDFCBANK.NS": 0.2750424448217318,
+      "ITC.NS": 0.23938879456706283,
+      "RELIANCE.NS": 0.2088285229202038,
+      "LT.NS": 0.1901528013582343,
+      "TCS.NS": 0.08658743633276741
+    },
+    "cash_weight": 0.0,
+    "excluded": {},
+    "flagged": {
+      "TCS.NS": "trailing 1-year drawdown -38.5% is worse than the 35% tolerance"
+    },
+    "risk_summary": {
+      "invested_fraction": 1.0,
+      "cash_fraction": 0.0,
+      "forecast_annual_vol_fully_invested": 0.16885805637049253,
+      "forecast_annual_vol_after_cash": 0.16885805637049253,
+      "trailing_1y_max_drawdown_fully_invested": -0.258473421783332,
+      "trailing_1y_max_drawdown_after_cash": -0.258473421783332,
+      "drawdown_tolerance": 0.35,
+      "within_tolerance": true,
+      "horizon_months": 12,
+      "one_sigma_range_over_horizon": 0.16885805637049253
+    },
+    "disclaimer": "RESEARCH PROTOTYPE, NOT PERSONALISED FINANCIAL ADVICE. Forecasts are uncertain. The models in this project are purely for research and learning purpose. Users must independently assess suitability."
+  }
+}

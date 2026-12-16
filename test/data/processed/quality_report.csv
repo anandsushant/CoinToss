@@ -1,0 +1,6 @@
+ticker,first_date,last_date,rows,duplicate_dates,missing_values,nonpositive_prices,zero_volume_days,volume_spikes_gt5x_median,longest_gap_calendar_days,close_vs_adj_close_first_day_pct
+RELIANCE.NS,2020-12-01,2026-12-04,1486,0,0,0,2,2,5,2.25
+TCS.NS,2020-12-01,2026-12-04,1486,0,0,0,2,3,5,16.77
+HDFCBANK.NS,2020-12-01,2026-12-04,1486,0,0,0,2,6,5,7.32
+ITC.NS,2020-12-01,2026-12-04,1486,0,0,0,1,11,5,28.93
+LT.NS,2020-12-01,2026-12-04,1486,0,0,0,2,6,5,6.41

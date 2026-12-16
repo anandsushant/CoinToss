@@ -1,0 +1,22 @@
+indicator,family,formula,lookback_days,intuition
+"close_sma{10,20,50,100,200}_ratio",Trend,AdjClose / SMA(n) - 1,"10,20,50,100,200",How far price sits above or below its average. Positive means an uptrend over that horizon.
+"close_ema{12,26}_ratio",Trend,AdjClose / EMA(n) - 1,"12,26",Same idea as SMA ratio but weights recent prices more.
+"macd_pct, macd_signal_pct, macd_hist_pct",Trend,(EMA12 - EMA26) / price; signal = EMA9 of MACD; hist = MACD - signal,"12,26,9",Trend direction and acceleration. A positive histogram means upward momentum is strengthening.
+adx_14,Trend,Average Directional Index (ta library),14,Trend strength regardless of direction. Above about 25 suggests a strong trend.
+rsi_14,Momentum,"RSI = 100 - 100/(1+RS), RS = avg gain / avg loss",14,"Overbought above about 70, oversold below about 30."
+roc_10,Momentum,(Close / Close(t-10) - 1) * 100,10,Speed of recent price change.
+"stoch_k_14, stoch_d_3",Momentum,%K = (C - Low14) / (High14 - Low14) * 100; %D = 3-day SMA of %K,"14,3",Where the close sits in its recent range. Near 100 means closing at the highs.
+williams_r_14,Momentum,(High14 - C) / (High14 - Low14) * -100,14,"Inverse of stochastic %K. Near 0 is overbought, near -100 is oversold."
+"bb_pctb_20, bb_width_20, bb_upper_dist, bb_lower_dist",Volatility,Bands = SMA20 +/- 2 std; %B = position within bands; width = (upper - lower) / middle,20,"Price position within its normal range, and how wide that range is."
+atr_14_pct,Volatility,ATR(14) / price; ATR = smoothed average of true range,14,Typical daily price range as a share of price.
+ret_std_20,Volatility,Rolling std of daily simple returns,20,Recent realised volatility. Volatility tends to cluster.
+obv_chg_10_norm,Volume,(OBV(t) - OBV(t-10)) / 20-day average volume,"10,20",Whether volume has been flowing into up days or down days. Normalised because raw OBV is a trending level.
+vol_ratio_20,Volume,Volume / 20-day average volume,20,Unusual activity. High values often accompany news.
+vol_chg_1,Volume,log(1 + Volume) day-over-day difference,1,One-day change in trading activity. log1p handles zero-volume days.
+mfi_14,Volume,Money Flow Index: RSI-style ratio using typical price * volume,14,"Volume-weighted overbought/oversold. Above 80 is overbought, below 20 oversold."
+"ret_lag1, ret_lag5, ret_lag20",Return/risk,"Simple return over the past 1, 5, 20 days, ending at t","1,5,20","Short, medium and monthly momentum or reversal."
+mdd_20,Return/risk,Rolling min over 20 days of (Close / rolling 20-day max - 1),20,Worst peak-to-trough fall in the last month.
+gap_ret,Return/risk,"Open(t) / Close(t-1) - 1, on adjusted prices",1,Overnight gap. Reflects news since the previous close.
+open_close_ret,Return/risk,AdjClose(t) / AdjOpen(t) - 1,1,Intraday move. Shows whether buyers or sellers won the session.
+y_target,Label,"1 if AdjClose(t+1) > AdjClose(t), else 0",forward 1 day,Next-session direction. NOT a feature.
+y_next_ret,Label,AdjClose(t+1) / AdjClose(t) - 1,forward 1 day,Used only to evaluate strategies and transaction costs.

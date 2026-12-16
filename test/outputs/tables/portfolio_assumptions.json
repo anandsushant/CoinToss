@@ -1,0 +1,23 @@
+{
+  "initial_capital_inr": 1000000,
+  "out_of_sample_period": [
+    "2025-07-01",
+    "2026-12-04"
+  ],
+  "rebalancing": "monthly, last trading day of each month, at the close",
+  "position_rules": "long-only, fully invested, max weight 40% per stock, no cash",
+  "estimation_window_days": 252,
+  "covariance": "Ledoit-Wolf shrinkage on rolling window; GARCH strategy uses GARCH volatility forecasts with window correlations",
+  "expected_returns": "rolling sample mean shrunk 50% toward cross-sectional mean (max-Sharpe only)",
+  "transaction_cost_per_side": 0.001,
+  "costs_note": "includes slippage; taxes and market impact excluded",
+  "risk_free_rate_annual": 0.06,
+  "benchmark": "^NSEI price index, buy-and-hold, no costs",
+  "stocks": [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "HDFCBANK.NS",
+    "ITC.NS",
+    "LT.NS"
+  ]
+}

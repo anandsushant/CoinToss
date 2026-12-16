@@ -1,0 +1,19 @@
+{
+  "features": [
+    "close_sma10_ratio",
+    "ret_lag20",
+    "bb_upper_dist",
+    "gap_ret",
+    "vol_ratio_20",
+    "stoch_k_14",
+    "close_sma200_ratio",
+    "atr_14_pct",
+    "ret_std_20",
+    "vol_chg_1"
+  ],
+  "n_features": 10,
+  "selected_using": "train-period fits; SHAP on validation period; test period not used",
+  "train_end": "2024-06-30",
+  "val_end": "2025-06-30",
+  "corr_threshold": 0.85
+}

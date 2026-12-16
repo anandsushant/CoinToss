@@ -1,0 +1,60 @@
+{
+  "input_features": [
+    "close_sma10_ratio",
+    "ret_lag20",
+    "bb_upper_dist",
+    "gap_ret",
+    "vol_ratio_20",
+    "stoch_k_14",
+    "close_sma200_ratio",
+    "atr_14_pct",
+    "ret_std_20",
+    "vol_chg_1"
+  ],
+  "mlp": {
+    "hidden_layers": [
+      32,
+      16
+    ],
+    "activation": "ReLU",
+    "dropout": 0.3,
+    "output": "sigmoid (BCEWithLogitsLoss)"
+  },
+  "gru": {
+    "run": true,
+    "sequence_length": 30,
+    "hidden_units": 32,
+    "dropout_on_output": 0.3
+  },
+  "optimiser": "Adam",
+  "learning_rate": 0.001,
+  "l2_weight_decay": 0.001,
+  "batch_size": 128,
+  "max_epochs": 200,
+  "early_stopping": "stop after 15 epochs without validation-loss improvement; weights restored to the best epoch",
+  "final_fit": "refit on train+val for the best epoch count found in stage 1",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "scaling": "StandardScaler fitted on training rows only (refitted on train+val for the final fit)",
+  "best_epochs_by_seed": {
+    "gru": [
+      30,
+      1,
+      38,
+      22,
+      1
+    ],
+    "mlp": [
+      12,
+      1,
+      1,
+      1,
+      10
+    ]
+  }
+}
